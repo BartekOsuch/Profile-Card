@@ -1,0 +1,71 @@
+body
+{
+    background-color: black;
+}
+.pic {
+   display: flex;
+   flex-direction: column;    /* <--- TO NAPRAWIA STRUKTURĘ (układa elementy w pionie) */
+   justify-content: center; /* Zmieniamy na flex-start, żeby elementy trzymały się góry */
+   align-items: center;       /* Centruje kartę/elementy w poziomie */
+   height: 100vh;             
+   padding-top: 20px;         
+}
+
+/* Styl dla samego zdjęcia – upewnij się, że ma te wymiary */
+.round {
+   width: 200px;              
+   height: 200px;             
+   border-radius: 50%;        
+   object-fit: cover;         
+}
+/* The new inner container */
+.card {
+   background: #e6b400;       /* Gives the container a clean background */
+   border-radius: 8px;        /* Softens the corners */
+   box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Adds a subtle shadow so it pops */
+   padding: 16px;             /* Adds space inside the container around the content */
+   max-width: 200px;          /* Prevents the card from getting too wide */
+}
+
+/* Keeps the image perfectly sized inside the card */
+.card img {
+   width: 100%;               /* Forces image to stretch to the exact width of the card */
+   height: auto;              /* Maintains the original aspect ratio */
+   border-radius: 4px;        /* Slightly rounds the image corners to match */
+}
+
+/* Styles the text below the photo */
+.name {
+   margin-top: 12px;          /* Pushes the text down away from the photo */
+   font-family: sans-serif;
+   color: #333333;
+   line-height: 1.4;
+   text-align: center;
+}
+.profession
+{
+    display: flex;
+    font-size:  10px;
+    align-content: center;
+    justify-content: center;
+}
+.location
+{
+    display: flex;
+    font-size:  10px;
+    align-content: center;
+    justify-content: center;
+}
+.description
+{
+    display: flex;
+    font-size:  12px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+.github
+{
+    text-align: center;
+    align-content: center;
+}
